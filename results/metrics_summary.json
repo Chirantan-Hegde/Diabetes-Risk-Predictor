@@ -1,0 +1,522 @@
+{
+  "dataset": {
+    "rows": 768,
+    "cols": 9,
+    "duplicates": 0,
+    "explicit_nulls": 0,
+    "outcome_counts": {
+      "0": 500,
+      "1": 268
+    },
+    "zero_counts": {
+      "Glucose": 5,
+      "BloodPressure": 35,
+      "SkinThickness": 227,
+      "Insulin": 374,
+      "BMI": 11
+    },
+    "zero_pcts": {
+      "Glucose": 0.65,
+      "BloodPressure": 4.56,
+      "SkinThickness": 29.56,
+      "Insulin": 48.7,
+      "BMI": 1.43
+    },
+    "train_medians": {
+      "Glucose": 117.0,
+      "BloodPressure": 72.0,
+      "SkinThickness": 29.0,
+      "Insulin": 125.0,
+      "BMI": 32.4
+    },
+    "train_size": 614,
+    "test_size": 154,
+    "train_pos": 214,
+    "train_neg": 400,
+    "test_pos": 54,
+    "test_neg": 100
+  },
+  "desc_raw": {
+    "Pregnancies": {
+      "count": 768.0,
+      "mean": 3.85,
+      "std": 3.37,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 6.0,
+      "max": 17.0
+    },
+    "Glucose": {
+      "count": 768.0,
+      "mean": 120.89,
+      "std": 31.97,
+      "min": 0.0,
+      "25%": 99.0,
+      "50%": 117.0,
+      "75%": 140.25,
+      "max": 199.0
+    },
+    "BloodPressure": {
+      "count": 768.0,
+      "mean": 69.11,
+      "std": 19.36,
+      "min": 0.0,
+      "25%": 62.0,
+      "50%": 72.0,
+      "75%": 80.0,
+      "max": 122.0
+    },
+    "SkinThickness": {
+      "count": 768.0,
+      "mean": 20.54,
+      "std": 15.95,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 23.0,
+      "75%": 32.0,
+      "max": 99.0
+    },
+    "Insulin": {
+      "count": 768.0,
+      "mean": 79.8,
+      "std": 115.24,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 30.5,
+      "75%": 127.25,
+      "max": 846.0
+    },
+    "BMI": {
+      "count": 768.0,
+      "mean": 31.99,
+      "std": 7.88,
+      "min": 0.0,
+      "25%": 27.3,
+      "50%": 32.0,
+      "75%": 36.6,
+      "max": 67.1
+    },
+    "DiabetesPedigreeFunction": {
+      "count": 768.0,
+      "mean": 0.47,
+      "std": 0.33,
+      "min": 0.08,
+      "25%": 0.24,
+      "50%": 0.37,
+      "75%": 0.63,
+      "max": 2.42
+    },
+    "Age": {
+      "count": 768.0,
+      "mean": 33.24,
+      "std": 11.76,
+      "min": 21.0,
+      "25%": 24.0,
+      "50%": 29.0,
+      "75%": 41.0,
+      "max": 81.0
+    },
+    "Outcome": {
+      "count": 768.0,
+      "mean": 0.35,
+      "std": 0.48,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0
+    }
+  },
+  "k_tuning": {
+    "k_range": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21
+    ],
+    "uniform_accs": [
+      71.82,
+      74.91,
+      74.58,
+      74.92,
+      75.41,
+      75.41,
+      76.06,
+      76.87,
+      76.87,
+      77.52,
+      77.68
+    ],
+    "weighted_accs": [
+      71.82,
+      74.75,
+      74.42,
+      74.92,
+      75.89,
+      75.57,
+      76.22,
+      76.71,
+      76.87,
+      77.03,
+      77.19
+    ],
+    "best_k_uniform": 21,
+    "best_k_weighted": 21,
+    "k_selected": 21
+  },
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 70.78,
+      "precision": 0.6,
+      "recall": 0.5,
+      "f1": 0.5455,
+      "macro_precision": 0.6761,
+      "macro_recall": 0.66,
+      "macro_f1": 0.6651,
+      "roc_auc": 0.8135,
+      "cv_mean": 78.99,
+      "cv_std": 1.94,
+      "cm": [
+        [
+          82,
+          18
+        ],
+        [
+          27,
+          27
+        ]
+      ],
+      "report": {
+        "Non-Diabetic": {
+          "precision": 0.7522935779816514,
+          "recall": 0.82,
+          "f1-score": 0.784688995215311,
+          "support": 100.0
+        },
+        "Diabetic": {
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1-score": 0.5454545454545454,
+          "support": 54.0
+        },
+        "accuracy": 0.7077922077922078,
+        "macro avg": {
+          "precision": 0.6761467889908257,
+          "recall": 0.6599999999999999,
+          "f1-score": 0.6650717703349283,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.698891933754319,
+          "recall": 0.7077922077922078,
+          "f1-score": 0.7008015907537438,
+          "support": 154.0
+        }
+      },
+      "correct": 109,
+      "incorrect": 45
+    },
+    "Decision Tree": {
+      "accuracy": 68.18,
+      "precision": 0.561,
+      "recall": 0.4259,
+      "f1": 0.4842,
+      "macro_precision": 0.6433,
+      "macro_recall": 0.623,
+      "macro_f1": 0.6271,
+      "roc_auc": 0.764,
+      "cv_mean": 72.95,
+      "cv_std": 5.94,
+      "cm": [
+        [
+          82,
+          18
+        ],
+        [
+          31,
+          23
+        ]
+      ],
+      "report": {
+        "Non-Diabetic": {
+          "precision": 0.7256637168141593,
+          "recall": 0.82,
+          "f1-score": 0.7699530516431925,
+          "support": 100.0
+        },
+        "Diabetic": {
+          "precision": 0.5609756097560976,
+          "recall": 0.42592592592592593,
+          "f1-score": 0.4842105263157895,
+          "support": 54.0
+        },
+        "accuracy": 0.6818181818181818,
+        "macro avg": {
+          "precision": 0.6433196632851285,
+          "recall": 0.6229629629629629,
+          "f1-score": 0.627081788979491,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.6679159390145792,
+          "recall": 0.6818181818181818,
+          "f1-score": 0.669757620684233,
+          "support": 154.0
+        }
+      },
+      "correct": 105,
+      "incorrect": 49
+    },
+    "KNN (k=21)": {
+      "accuracy": 72.73,
+      "precision": 0.62,
+      "recall": 0.5741,
+      "f1": 0.5962,
+      "macro_precision": 0.6994,
+      "macro_recall": 0.692,
+      "macro_f1": 0.6951,
+      "roc_auc": 0.8102,
+      "cv_mean": 77.68,
+      "cv_std": 2.36,
+      "cm": [
+        [
+          81,
+          19
+        ],
+        [
+          23,
+          31
+        ]
+      ],
+      "report": {
+        "Non-Diabetic": {
+          "precision": 0.7788461538461539,
+          "recall": 0.81,
+          "f1-score": 0.7941176470588235,
+          "support": 100.0
+        },
+        "Diabetic": {
+          "precision": 0.62,
+          "recall": 0.5740740740740741,
+          "f1-score": 0.5961538461538461,
+          "support": 54.0
+        },
+        "accuracy": 0.7272727272727273,
+        "macro avg": {
+          "precision": 0.6994230769230769,
+          "recall": 0.692037037037037,
+          "f1-score": 0.6951357466063348,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.7231468531468531,
+          "recall": 0.7272727272727273,
+          "f1-score": 0.7247017688194158,
+          "support": 154.0
+        }
+      },
+      "correct": 112,
+      "incorrect": 42
+    },
+    "Weighted KNN (k=21)": {
+      "accuracy": 73.38,
+      "precision": 0.6327,
+      "recall": 0.5741,
+      "f1": 0.6019,
+      "macro_precision": 0.7068,
+      "macro_recall": 0.697,
+      "macro_f1": 0.701,
+      "roc_auc": 0.8102,
+      "cv_mean": 77.19,
+      "cv_std": 2.45,
+      "cm": [
+        [
+          82,
+          18
+        ],
+        [
+          23,
+          31
+        ]
+      ],
+      "report": {
+        "Non-Diabetic": {
+          "precision": 0.780952380952381,
+          "recall": 0.82,
+          "f1-score": 0.8,
+          "support": 100.0
+        },
+        "Diabetic": {
+          "precision": 0.6326530612244898,
+          "recall": 0.5740740740740741,
+          "f1-score": 0.6019417475728155,
+          "support": 54.0
+        },
+        "accuracy": 0.7337662337662337,
+        "macro avg": {
+          "precision": 0.7068027210884353,
+          "recall": 0.697037037037037,
+          "f1-score": 0.7009708737864078,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.7289513207880556,
+          "recall": 0.7337662337662337,
+          "f1-score": 0.7305510023956625,
+          "support": 154.0
+        }
+      },
+      "correct": 113,
+      "incorrect": 41
+    },
+    "Gaussian Naive Bayes": {
+      "accuracy": 70.13,
+      "precision": 0.569,
+      "recall": 0.6111,
+      "f1": 0.5893,
+      "macro_precision": 0.6751,
+      "macro_recall": 0.6806,
+      "macro_f1": 0.6773,
+      "roc_auc": 0.7765,
+      "cv_mean": 77.2,
+      "cv_std": 2.37,
+      "cm": [
+        [
+          75,
+          25
+        ],
+        [
+          21,
+          33
+        ]
+      ],
+      "report": {
+        "Non-Diabetic": {
+          "precision": 0.78125,
+          "recall": 0.75,
+          "f1-score": 0.7653061224489796,
+          "support": 100.0
+        },
+        "Diabetic": {
+          "precision": 0.5689655172413793,
+          "recall": 0.6111111111111112,
+          "f1-score": 0.5892857142857143,
+          "support": 54.0
+        },
+        "accuracy": 0.7012987012987013,
+        "macro avg": {
+          "precision": 0.6751077586206897,
+          "recall": 0.6805555555555556,
+          "f1-score": 0.6772959183673469,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.7068125839677564,
+          "recall": 0.7012987012987013,
+          "f1-score": 0.7035846806254968,
+          "support": 154.0
+        }
+      },
+      "correct": 108,
+      "incorrect": 46
+    },
+    "ANN (MLP)": {
+      "accuracy": 71.43,
+      "precision": 0.6667,
+      "recall": 0.3704,
+      "f1": 0.4762,
+      "macro_precision": 0.6962,
+      "macro_recall": 0.6352,
+      "macro_f1": 0.6399,
+      "roc_auc": 0.7765,
+      "cv_mean": 76.22,
+      "cv_std": 4.04,
+      "cm": [
+        [
+          90,
+          10
+        ],
+        [
+          34,
+          20
+        ]
+      ],
+      "report": {
+        "Non-Diabetic": {
+          "precision": 0.7258064516129032,
+          "recall": 0.9,
+          "f1-score": 0.8035714285714286,
+          "support": 100.0
+        },
+        "Diabetic": {
+          "precision": 0.6666666666666666,
+          "recall": 0.37037037037037035,
+          "f1-score": 0.47619047619047616,
+          "support": 54.0
+        },
+        "accuracy": 0.7142857142857143,
+        "macro avg": {
+          "precision": 0.696236559139785,
+          "recall": 0.6351851851851852,
+          "f1-score": 0.6398809523809523,
+          "support": 154.0
+        },
+        "weighted avg": {
+          "precision": 0.7050691244239631,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.6887755102040816,
+          "support": 154.0
+        }
+      },
+      "correct": 110,
+      "incorrect": 44
+    }
+  },
+  "best_model": "Logistic Regression",
+  "lr_coefs": {
+    "Pregnancies": 0.3769,
+    "Glucose": 1.041,
+    "BloodPressure": -0.0471,
+    "SkinThickness": 0.0295,
+    "Insulin": -0.071,
+    "BMI": 0.5687,
+    "DiabetesPedigreeFunction": 0.2316,
+    "Age": 0.1514,
+    "Glucose_BMI_Index": 0.2097
+  },
+  "lr_intercept": -0.8653,
+  "dt_feature_importance": {
+    "Pregnancies": 0.0,
+    "BloodPressure": 0.0,
+    "Insulin": 0.0,
+    "SkinThickness": 0.0254,
+    "BMI": 0.0449,
+    "DiabetesPedigreeFunction": 0.0449,
+    "Glucose": 0.0632,
+    "Age": 0.1355,
+    "Glucose_BMI_Index": 0.6861
+  },
+  "ann_epochs": 35,
+  "ann_final_loss": 0.4464,
+  "sample_patient": {
+    "Pregnancies": 4.0,
+    "Glucose": 158.0,
+    "BloodPressure": 80.0,
+    "SkinThickness": 32.0,
+    "Insulin": 160.0,
+    "BMI": 34.2,
+    "DiabetesPedigreeFunction": 0.68,
+    "Age": 45.0
+  },
+  "sample_prediction": 1,
+  "sample_prob_pct": 73.46,
+  "sample_glucose_bmi_index": 54.04
+}
